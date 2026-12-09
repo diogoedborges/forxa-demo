@@ -1,0 +1,18 @@
+---
+interface Props {
+  firstLine: string;
+  secondLine: string;
+  service: string;
+  action: string;
+  imageAlt: string;
+}
+const { firstLine, secondLine, service, action, imageAlt } = Astro.props;
+---
+<section class="hero" aria-labelledby="headline">
+  <img class="hero-image" src="/assets/hero.webp" srcset="/assets/hero-small.webp 760w, /assets/hero.webp 1500w" sizes="100vw" width="1500" height="1000" alt={imageAlt} fetchpriority="high">
+  <div class="wrap hero-inner" data-enter>
+    <h1 id="headline"><span>{firstLine}</span> <span>{secondLine}</span></h1>
+    <p class="hero-service">{service}</p>
+    <a class="button hero-shortcut" href="#request">{action}</a>
+  </div>
+</section>
