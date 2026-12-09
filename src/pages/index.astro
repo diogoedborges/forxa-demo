@@ -2,7 +2,7 @@
 import Layout from '../components/Layout.astro';
 import Hero from '../components/Hero.astro';
 ---
-<Layout lang="ca" title="FORXA · Demo en català" description="Forxa reforça equips de constructores a Andorra amb personal per a obra. Facturació per hores treballades. Demana personal per al teu projecte.">
+<Layout lang="ca" title="FORXA · Demo en català" description="Demo de FORXA: així demana una constructora personal de reforç per a les seves obres a Andorra, amb facturació per hores treballades.">
 <a class="skip" href="#main">Ves al contingut</a>
 <header class="header"><div class="wrap header-inner">
   <a class="brand" href="/"><img src="/assets/forxa.svg" width="984" height="159" alt="FORXA"></a>
@@ -14,28 +14,28 @@ import Hero from '../components/Hero.astro';
 <section class="process" id="process" aria-labelledby="process-title">
   <div class="wrap process-inner">
     <div class="process-head"><p class="index">01 / L’ENCÀRREC</p><h2 id="process-title">Com funciona</h2></div>
-    <ol class="steps"><li><span class="step-number" aria-hidden="true">01</span><h3>Revisem la necessitat</h3><p>Valorem la ubicació, les dates i el tipus de suport que necessita el teu equip.</p></li><li><span class="step-number" aria-hidden="true">02</span><h3>Acordem el reforç</h3><p>Concretem els perfils, l’abast i les condicions amb la constructora abans de confirmar-lo.</p></li><li><span class="step-number" aria-hidden="true">03</span><h3>Reforcem el teu equip</h3><p>FORXA contracta el personal que s’incorpora a la teva obra segons el que s’ha acordat.</p></li></ol>
+    <ol class="steps"><li><span class="step-number" aria-hidden="true">01</span><h3>Revisem què necessites</h3><p>Revisem on és l’obra, quan necessites el reforç i quins perfils busques.</p></li><li><span class="step-number" aria-hidden="true">02</span><h3>Acordem el reforç</h3><p>Acordem amb tu quin personal cal, durant quant de temps i en quines condicions.</p></li><li><span class="step-number" aria-hidden="true">03</span><h3>Reforcem el teu equip</h3><p>FORXA contracta el personal, que s’incorpora a la teva obra en les condicions acordades.</p></li></ol>
     <figure class="process-shot"><img src="/assets/process.webp" srcset="/assets/process-small.webp 560w, /assets/process.webp 1050w" sizes="(max-width: 610px) calc(100vw - 40px), (min-width: 1450px) 642px, 44vw" width="1050" height="700" loading="lazy" alt="Mans amb guants prenen una mesura sobre l’encofrat de fusta."></figure>
     <div class="billing">
-      <div><p class="index">Abans d’enviar</p><h3>Pagues per les hores treballades.</h3><p>Sol·licitar reforç no reserva personal ni genera cap càrrec.</p></div>
+      <div><p class="index">Facturació</p><h3>Pagues per les hores treballades.</h3><p>Fer una consulta no reserva personal ni té cap cost.</p></div>
       <a class="button" href="#request">Sol·licitar reforç</a>
     </div>
   </div>
 </section>
 <section class="request" id="request" aria-labelledby="request-title" tabindex="-1">
   <div class="wrap request-inner">
-    <div class="request-head"><p class="index">02 / SOL·LICITUD</p><h2 id="request-title">Quin reforç necessites?</h2><p>Per a obres de constructores a Andorra.</p></div>
+    <div class="request-head"><p class="index">02 / SOL·LICITUD</p><h2 id="request-title">Quin reforç necessites?</h2><p>Indica on és l’obra, quantes persones necessites i durant quant de temps.</p></div>
     <div class="request-grid">
       <div class="sheet">
-        <p class="demo-tag" id="demo-note">DEMO · FORMULARI DE PROVA</p>
-        <p class="muted" id="demo-safety">Fes servir dades fictícies. El formulari no envia ni desa res.</p>
+        <p class="demo-tag" id="demo-note">Formulari de demostració</p>
+        <p class="muted" id="demo-safety">Pots provar-lo amb dades fictícies. No s’envien ni es desen.</p>
         <form id="request-form" method="dialog" aria-describedby="demo-note demo-safety" autocomplete="off">
           <div class="fields">
             <label class="field" for="location"><span>Localitat de l’obra</span><input id="location" name="location" type="text" maxlength="120" placeholder="Ex.: Encamp" required autocomplete="off"></label>
-            <label class="field"><span>Perfil que necessites</span><select name="profile" required><option value="" selected disabled>Tria un perfil</option><option>Peó d’obra</option><option>Oficial de construcció</option><option>Un altre perfil o diversos perfils</option></select></label>
+            <label class="field"><span>Perfil que necessites</span><select name="profile" required><option value="" selected disabled>Tria un perfil</option><option>Peó d’obra</option><option>Oficial de construcció</option><option>Un altre perfil o més d’un</option></select></label>
             <label class="field"><span>Nombre de persones</span><input type="number" name="people" min="1" max="999" step="1" inputmode="numeric" placeholder="2" required></label>
             <label class="field" for="duration"><span>Durada aproximada</span><input id="duration" name="duration" type="text" maxlength="100" placeholder="Ex.: 3 setmanes" required autocomplete="off"></label>
-            <div class="field date-group"><label for="start">Data orientativa</label><input id="start" type="date" name="start" required><label class="checkbox"><input type="checkbox" name="flexible"> <span>La data encara està per confirmar</span></label></div>
+            <div class="field date-group"><label for="start">Data orientativa</label><input id="start" type="date" name="start" required><label class="checkbox"><input type="checkbox" name="flexible"> <span>Encara no tinc la data confirmada</span></label></div>
             <label class="field"><span>Detalls de l’obra (opcional)</span><textarea name="details" maxlength="400" rows="3" placeholder="Ex.: suport en encofrat o rehabilitació"></textarea></label>
           </div>
           <fieldset class="contact"><legend>Contacte de l’empresa</legend><div class="fields">
@@ -46,18 +46,18 @@ import Hero from '../components/Hero.astro';
           <noscript><p>Activa el JavaScript per provar la revisió local de la sol·licitud.</p></noscript>
         </form>
         <div id="review" hidden>
-          <p class="index">02 / REVISIÓ</p><h3 tabindex="-1">Comprova les dades</h3>
+          <p class="index">02 / REVISIÓ</p><h3 tabindex="-1">Revisa la sol·licitud</h3>
           <dl class="review-list"><div data-review-row="location"><dt>Localitat de l’obra</dt><dd data-review="location"></dd></div><div data-review-row="profile"><dt>Perfil que necessites</dt><dd data-review="profile"></dd></div><div data-review-row="people"><dt>Nombre de persones</dt><dd data-review="people"></dd></div><div data-review-row="start"><dt>Data orientativa</dt><dd data-review="start"></dd></div><div data-review-row="duration"><dt>Durada aproximada</dt><dd data-review="duration"></dd></div><div data-review-row="company"><dt>Empresa</dt><dd data-review="company"></dd></div><div data-review-row="email"><dt>Correu professional</dt><dd data-review="email"></dd></div><div data-review-row="details"><dt>Detalls de l’obra</dt><dd data-review="details"></dd></div></dl>
-          <p class="muted">És una demostració. No s’envia ni es desa cap dada.</p><div class="actions"><button type="button" class="secondary" id="edit">Editar les dades</button><button type="button" class="button" id="confirm">Simular la sol·licitud</button></div>
+          <p class="muted">Pots corregir les dades abans d’acabar la prova.</p><div class="actions"><button type="button" class="secondary" id="edit">Editar les dades</button><button type="button" class="button" id="confirm">Simular la sol·licitud</button></div>
         </div>
-        <div id="success" hidden><h3 tabindex="-1">Sol·licitud simulada</h3><p>No s’ha enviat res ni s’ha reservat personal.</p><button class="secondary" type="button" id="reset">Fer una altra prova</button></div>
+        <div id="success" hidden><h3 tabindex="-1">Sol·licitud simulada</h3><p>Has completat la prova. No s’ha enviat la sol·licitud ni s’ha reservat personal.</p><button class="secondary" type="button" id="reset">Fer una altra prova</button></div>
       </div>
     </div>
   </div>
 </section>
 <section class="faq" id="questions" aria-labelledby="faq-title"><div class="wrap faq-inner">
   <div><p class="index">03 / FAQ</p><h2 id="faq-title">Preguntes freqüents</h2></div>
-  <div class="faq-items"><details><summary>A qui s’adreça el servei?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>A constructores amb obres a Andorra. La sol·licitud la pot fer un cap d’obra, un responsable de compres o un altre representant de l’empresa.</p></details><details><summary>Puc fer una sol·licitud amb dates aproximades?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>Sí. Indica una data d’inici orientativa i la durada que preveus. Això permet valorar el reforç que necessita l’obra.</p></details><details><summary>Enviar la sol·licitud confirma el reforç?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>La sol·licitud obre la conversa. El reforç es concreta després de revisar la necessitat i acordar les condicions amb la constructora.</p></details></div>
+  <div class="faq-items"><details><summary>A qui s’adreça el servei?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>A constructores amb obres a Andorra. Pot demanar el reforç la persona responsable de l’obra, de compres o un altre representant de la constructora.</p></details><details><summary>I si encara no tinc les dates tancades?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>Pots indicar una data aproximada o deixar-la pendent. Afegeix quant de temps creus que necessitaràs el reforç.</p></details><details><summary>La sol·licitud confirma la incorporació del personal?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>No. Primer revisem què necessita l’obra i acordem les condicions amb la constructora. El formulari d’aquesta demo no envia sol·licituds reals.</p></details></div>
 </div></section>
 </main>
 <footer><div class="wrap footer-inner">

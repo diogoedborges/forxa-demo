@@ -2,7 +2,7 @@
 import Layout from '../../components/Layout.astro';
 import Hero from '../../components/Hero.astro';
 ---
-<Layout lang="es" title="FORXA · Demo en castellano" description="Forxa refuerza equipos de constructoras en Andorra con personal para obra. Facturación por horas trabajadas. Solicita personal para tu proyecto.">
+<Layout lang="es" title="FORXA · Demo en castellano" description="Demo de FORXA: así solicita una constructora personal de refuerzo para sus obras en Andorra, con facturación por horas trabajadas.">
 <a class="skip" href="#main">Ir al contenido</a>
 <header class="header"><div class="wrap header-inner">
   <a class="brand" href="/es/"><img src="/assets/forxa.svg" width="984" height="159" alt="FORXA"></a>
@@ -14,31 +14,31 @@ import Hero from '../../components/Hero.astro';
 <section class="process" id="process" aria-labelledby="process-title">
   <div class="wrap process-inner">
     <div class="process-head"><p class="index">01 / EL ENCARGO</p><h2 id="process-title">Cómo funciona</h2></div>
-    <ol class="steps"><li><span class="step-number" aria-hidden="true">01</span><h3>Revisamos la necesidad</h3><p>Valoramos la ubicación, las fechas y el tipo de apoyo que necesita tu equipo.</p></li><li><span class="step-number" aria-hidden="true">02</span><h3>Acordamos el refuerzo</h3><p>Concretamos perfiles, alcance y condiciones con la constructora antes de confirmarlo.</p></li><li><span class="step-number" aria-hidden="true">03</span><h3>Reforzamos tu equipo</h3><p>FORXA contrata al personal que se incorpora a tu obra según lo acordado.</p></li></ol>
+    <ol class="steps"><li><span class="step-number" aria-hidden="true">01</span><h3>Revisamos qué necesitas</h3><p>Revisamos dónde está la obra, cuándo necesitas el refuerzo y qué perfiles buscas.</p></li><li><span class="step-number" aria-hidden="true">02</span><h3>Acordamos el refuerzo</h3><p>Acordamos contigo qué personal hace falta, durante cuánto tiempo y en qué condiciones.</p></li><li><span class="step-number" aria-hidden="true">03</span><h3>Reforzamos tu equipo</h3><p>FORXA contrata al personal, que se incorpora a tu obra en las condiciones acordadas.</p></li></ol>
     <figure class="process-shot"><img src="/assets/process.webp" srcset="/assets/process-small.webp 560w, /assets/process.webp 1050w" sizes="(max-width: 610px) calc(100vw - 40px), (min-width: 1450px) 642px, 44vw" width="1050" height="700" loading="lazy" alt="Unas manos con guantes toman una medida sobre el encofrado de madera."></figure>
     <div class="billing">
-      <div><p class="index">Antes de enviar</p><h3>Pagas por las horas trabajadas.</h3><p>Solicitar refuerzo no reserva personal ni genera un cargo.</p></div>
+      <div><p class="index">Facturación</p><h3>Pagas por las horas trabajadas.</h3><p>Hacer una consulta no reserva personal ni tiene coste.</p></div>
       <a class="button" href="#request">Solicitar refuerzo</a>
     </div>
   </div>
 </section>
 <section class="request" id="request" aria-labelledby="request-title" tabindex="-1">
   <div class="wrap request-inner">
-    <div class="request-head"><p class="index">02 / SOLICITUD</p><h2 id="request-title">¿Qué refuerzo necesitas?</h2><p>Para obras de constructoras en Andorra.</p></div>
+    <div class="request-head"><p class="index">02 / SOLICITUD</p><h2 id="request-title">¿Qué refuerzo necesitas?</h2><p>Indica dónde está la obra, cuántas personas necesitas y durante cuánto tiempo.</p></div>
     <div class="request-grid">
       <div class="sheet">
-        <p class="demo-tag" id="demo-note">DEMO · FORMULARIO DE PRUEBA</p>
-        <p class="muted" id="demo-safety">Usa datos ficticios. El formulario no envía ni guarda nada.</p>
+        <p class="demo-tag" id="demo-note">Formulario de demostración</p>
+        <p class="muted" id="demo-safety">Puedes probarlo con datos ficticios. No se envían ni se guardan.</p>
         <form id="request-form" method="dialog" aria-describedby="demo-note demo-safety" autocomplete="off">
           <div class="fields">
             <label class="field" for="location"><span>Localidad de la obra</span><input id="location" name="location" type="text" maxlength="120" placeholder="Ej.: Encamp" required autocomplete="off"></label>
-            <label class="field"><span>Perfil que necesitas</span><select name="profile" required><option value="" selected disabled>Elige un perfil</option><option>Peón de obra</option><option>Oficial de construcción</option><option>Otro perfil o varios perfiles</option></select></label>
+            <label class="field"><span>Perfil que necesitas</span><select name="profile" required><option value="" selected disabled>Elige un perfil</option><option>Peón de obra</option><option>Oficial de construcción</option><option>Otro perfil o varios</option></select></label>
             <label class="field"><span>Número de personas</span><input type="number" name="people" min="1" max="999" step="1" inputmode="numeric" placeholder="2" required></label>
             <label class="field" for="duration"><span>Duración aproximada</span><input id="duration" name="duration" type="text" maxlength="100" placeholder="Ej.: 3 semanas" required autocomplete="off"></label>
-            <div class="field date-group"><label for="start">Fecha orientativa</label><input id="start" type="date" name="start" required><label class="checkbox"><input type="checkbox" name="flexible"> <span>La fecha aún está por confirmar</span></label></div>
+            <div class="field date-group"><label for="start">Fecha orientativa</label><input id="start" type="date" name="start" required><label class="checkbox"><input type="checkbox" name="flexible"> <span>Aún no tengo fecha confirmada</span></label></div>
             <label class="field"><span>Detalles de la obra (opcional)</span><textarea name="details" maxlength="400" rows="3" placeholder="Ej.: apoyo en encofrado o rehabilitación"></textarea></label>
           </div>
-          <fieldset class="contact"><legend>Contacto de empresa</legend><div class="fields">
+          <fieldset class="contact"><legend>Contacto de la empresa</legend><div class="fields">
             <label class="field" for="company"><span>Empresa</span><input id="company" name="company" type="text" maxlength="120" placeholder="Ej.: Constructora Ejemplo" required autocomplete="off"></label>
             <label class="field" for="email"><span>Correo profesional</span><input id="email" name="email" type="email" maxlength="254" placeholder="Ej.: obra@example.com" required autocomplete="off"></label>
           </div></fieldset>
@@ -46,18 +46,18 @@ import Hero from '../../components/Hero.astro';
           <noscript><p>Activa JavaScript para probar la revisión local de la solicitud.</p></noscript>
         </form>
         <div id="review" hidden>
-          <p class="index">02 / REVISIÓN</p><h3 tabindex="-1">Comprueba los datos</h3>
+          <p class="index">02 / REVISIÓN</p><h3 tabindex="-1">Revisa tu solicitud</h3>
           <dl class="review-list"><div data-review-row="location"><dt>Localidad de la obra</dt><dd data-review="location"></dd></div><div data-review-row="profile"><dt>Perfil que necesitas</dt><dd data-review="profile"></dd></div><div data-review-row="people"><dt>Número de personas</dt><dd data-review="people"></dd></div><div data-review-row="start"><dt>Fecha orientativa</dt><dd data-review="start"></dd></div><div data-review-row="duration"><dt>Duración aproximada</dt><dd data-review="duration"></dd></div><div data-review-row="company"><dt>Empresa</dt><dd data-review="company"></dd></div><div data-review-row="email"><dt>Correo profesional</dt><dd data-review="email"></dd></div><div data-review-row="details"><dt>Detalles de la obra</dt><dd data-review="details"></dd></div></dl>
-          <p class="muted">Es una demostración. No se envía ni se guarda ningún dato.</p><div class="actions"><button type="button" class="secondary" id="edit">Editar datos</button><button type="button" class="button" id="confirm">Simular solicitud</button></div>
+          <p class="muted">Puedes corregir los datos antes de terminar la prueba.</p><div class="actions"><button type="button" class="secondary" id="edit">Editar datos</button><button type="button" class="button" id="confirm">Simular solicitud</button></div>
         </div>
-        <div id="success" hidden><h3 tabindex="-1">Solicitud simulada</h3><p>No se ha enviado nada ni se ha reservado personal.</p><button class="secondary" type="button" id="reset">Hacer otra prueba</button></div>
+        <div id="success" hidden><h3 tabindex="-1">Solicitud simulada</h3><p>Has completado la prueba. No se ha enviado la solicitud ni se ha reservado personal.</p><button class="secondary" type="button" id="reset">Hacer otra prueba</button></div>
       </div>
     </div>
   </div>
 </section>
 <section class="faq" id="questions" aria-labelledby="faq-title"><div class="wrap faq-inner">
   <div><p class="index">03 / FAQ</p><h2 id="faq-title">Preguntas frecuentes</h2></div>
-  <div class="faq-items"><details><summary>¿A quién se dirige el servicio?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>A constructoras con obras en Andorra. Puede solicitarlo un jefe de obra, un responsable de compras u otro representante de la empresa.</p></details><details><summary>¿Puedo enviar una solicitud con fechas aproximadas?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>Sí. Indica una fecha de inicio orientativa y la duración que prevés. Así se puede valorar el refuerzo que necesita la obra.</p></details><details><summary>¿Enviar la solicitud confirma el refuerzo?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>La solicitud abre la conversación. El refuerzo se concreta tras revisar la necesidad y acordar las condiciones con la constructora.</p></details></div>
+  <div class="faq-items"><details><summary>¿Para quién es el servicio?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>A constructoras con obras en Andorra. Puede solicitar el refuerzo la persona a cargo de la obra, de compras u otro representante de la constructora.</p></details><details><summary>¿Y si aún no tengo las fechas cerradas?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>Puedes indicar una fecha aproximada o marcarla como pendiente. Añade cuánto tiempo crees que necesitarás el refuerzo.</p></details><details><summary>¿La solicitud confirma la incorporación del personal?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="1.6" d="M5 12h14M12 5v14"/></svg></summary><p>No. Primero revisamos qué necesita la obra y acordamos las condiciones con la constructora. El formulario de esta demo no envía solicitudes reales.</p></details></div>
 </div></section>
 </main>
 <footer><div class="wrap footer-inner">
